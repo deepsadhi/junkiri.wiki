@@ -1,9 +1,10 @@
 ### Requirements
 
 1. [Python](https://www.python.org/downloads/)
-2. [NodeMCU](http://nodemcu.com/index_en.html) and an USB cable
-3. [esptool](https://github.com/espressif/esptool)
-4. [NodeMCU firmware](https://github.com/nodemcu/nodemcu-firmware/releases/download/0.9.6-dev_20150704/nodemcu_float_0.9.6-dev_20150704.bin)
+2. [esptool](https://github.com/espressif/esptool)
+3. [NodeMCU firmware](https://github.com/nodemcu/nodemcu-firmware/releases/download/0.9.6-dev_20150704/nodemcu_float_0.9.6-dev_20150704.bin)
+4. [NodeMCU](http://nodemcu.com/index_en.html) and an USB cable
+
 
 ### Steps to flash NodeMCU
 
