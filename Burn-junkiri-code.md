@@ -25,12 +25,13 @@ $ java -jar ESPlorer.jar
 5. Select USB from drop down and click on Open button
 [[esplorer/esplorer.png]]
 5. Press RST button of NodeMCU
-6. Open nodemcu/config.broker.lua from Junkiri directory 
+6. Open nodemcu/config.broker.lua from Junkiri directory
 [[esplorer/broker.png]]
 7. Set BROKER_HOST to your server IP addres sand save it
-8. Open nodemcu/config.wifi.lua from Junkiri directory 
+8. Open nodemcu/config.wifi.lua from Junkiri directory
 [[esplorer/wifi.png]]
 9. Set WIFI_SSID and WIFI_PASS of your router and save it
-10. Step by step burn all lua files from junkiri/nodemcu to NodeMCU by clicking on Upload button 
+10. Step by step burn all lua files from junkiri/nodemcu to NodeMCU by clicking on Upload button
+[[esplorer/open.png]]
 [[esplorer/burn.png]]
 
