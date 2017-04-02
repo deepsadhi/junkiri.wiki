@@ -1,3 +1,8 @@
+Requirements
+
+1. [Java](https://www.java.com/en/download/linux_manual.jsp)
+
+
 ### Steps to burn junkiri code
 
 1. Download Junkiri  
@@ -17,3 +22,4 @@ $ unzip ESPlorer.zip
 $ cd ESPlorer
 $ java -jar ESPlorer.jar
 ```
+5. ![url](a)
