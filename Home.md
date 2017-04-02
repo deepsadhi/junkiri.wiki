@@ -19,7 +19,7 @@ $ cd junkiri
 $ npm install
 ```
 
-Junkiri commands
+### Junkiri commands
 ```
 $ npm run start:dev         # Start app in development mode 
 $ npm run docs:lint         # Check docs error
@@ -29,3 +29,8 @@ $ npm run watch:sass        # Watch SASS changes
 $ npm run stop:production   # Stop app
 $ npm run start:production  # Deploy app
 ```
+
+### App url
+- App [http://localhost:8000](http://localhost:8000)
+- Dashboard [http://localhost:8000/login](http://localhost:8000/login)
+> Dashboard default username/password is **admin**/**admin**
