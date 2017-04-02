@@ -32,6 +32,6 @@ $ java -jar ESPlorer.jar
 [[esplorer/wifi.png]]
 9. Set WIFI_SSID and WIFI_PASS of your router and save it
 10. Step by step burn all lua files from junkiri/nodemcu to NodeMCU by clicking on Upload button
-[[esplorer/open.png]]
+[[esplorer/open.png]] 
 [[esplorer/burn.png]]
 
