@@ -1,37 +1,28 @@
-Requirements
+### Requirements
 
 1. [Java](https://www.java.com/en/download/linux_manual.jsp)
+2. [Junkiri](https://github.com/deepsadhi/junkiri/wiki)
+3. [ESPlorer](http://esp8266.ru/esplorer-latest/?f=ESPlorer.zip)
+4. [Flash NodeMCU firmware](https://github.com/deepsadhi/junkiri/wiki/Flash-NodeMCU-firmware)
 
 
-### Steps to burn junkiri code
-
-1. Download Junkiri
-```
-$ git clone https://github.com/deepsadhi/junkiri
-$ # OR
-$ wget https://codeload.github.com/deepsadhi/junkiri/zip/master
-$ unzip junkiri-master.zip
-```
-2. Download [ESPlorer](http://esp8266.ru/esplorer-latest/?f=ESPlorer.zip) (IDE for ESP8266) from [ESP8266](https://esp8266.ru/esplorer/)
-3. Unzip ESPlorer.zip
-```
-$ unzip ESPlorer.zip
-```
-4. Run ESPlorer
+### Steps to burn Junkiri code
+1. Connect NodeMCU to computer via USB cable
+2. Run ESPlorer
 ```
 $ cd ESPlorer
 $ java -jar ESPlorer.jar
 ```
-5. Select USB from drop down and click on Open button
+3. Select USB from drop down and click on Open button
 [[esplorer/esplorer.png]]
-5. Press RST button of NodeMCU
-6. Open nodemcu/config.broker.lua from Junkiri directory
+4. Press RST button of NodeMCU
+5. Open nodemcu/config.broker.lua from Junkiri directory
 [[esplorer/broker.png]]
-7. Set BROKER_HOST to your server IP addres sand save it
-8. Open nodemcu/config.wifi.lua from Junkiri directory
+6. Set BROKER_HOST to your server IP addres sand save it
+7. Open nodemcu/config.wifi.lua from Junkiri directory
 [[esplorer/wifi.png]]
-9. Set WIFI_SSID and WIFI_PASS of your router and save it
-10. Step by step burn all lua files from junkiri/nodemcu to NodeMCU by clicking on Upload button
+8. Set WIFI_SSID and WIFI_PASS of your router and save it
+9. Step by step burn all lua files from junkiri/nodemcu to NodeMCU by clicking on Upload button
 [[esplorer/open.png]] 
 [[esplorer/burn.png]]
 
