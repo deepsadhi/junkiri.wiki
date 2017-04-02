@@ -13,7 +13,7 @@
 ### Floors (http://localhost:8000/admin/floors)
 [[junkiri/floors.png]]
 
-### Floor create (http://localhost:8000/admin/floors/create)
+### Create floor (http://localhost:8000/admin/floors/create)
 [[junkiri/floor.create.png]]
 
 ### Areas (http://localhost:8000/admin/areas)
