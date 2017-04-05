@@ -2,9 +2,10 @@
 1. [Node.js](https://nodejs.org/en/download/) 
 
 ### Install 
-```bash
+```
 $ wget https://codeload.github.com/deepsadhi/junkiri/zip/master
 $ unzip junkiri-master.zip
+$ mv junkiri-master junkiri
 $ cd junkiri
 $ npm install
 ```
