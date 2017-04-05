@@ -1,20 +1,10 @@
 ### Requirements
 1. [Node.js](https://nodejs.org/en/download/) 
-2. Wget or Git
-
-### Download via git
-```
-$ git clone https://github.com/deepsadhi/junkiri
-```
-
-### Download via wget
-```
-$ wget https://codeload.github.com/deepsadhi/junkiri/zip/master
-$ unzip junkiri-master.zip
-```
 
 ### Install 
-```
+```bash
+$ wget https://codeload.github.com/deepsadhi/junkiri/zip/master
+$ unzip junkiri-master.zip
 $ cd junkiri
 $ npm install
 ```
