@@ -1,6 +1,3 @@
-### App (http://localhost:8000)
-[[junkiri/app.png]]
-
 ### Login (http://localhost:8000/login)
 [[junkiri/login.png]]
 
@@ -28,5 +25,8 @@
 ### Create switch (http://localhost:8000/admin/switches/create)
 [[junkiri/switch.create.png]]
 
-### Change username/password
+### Change username/password (http://localhost:8000/admin/change-password)
 [[junkiri/change.password.png]]
+
+### App (http://localhost:8000)
+[[junkiri/app.png]]
