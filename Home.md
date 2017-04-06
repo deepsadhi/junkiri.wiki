@@ -21,7 +21,7 @@ $ npm run stop:production   # Stop app
 $ npm run start:production  # Deploy app
 ```
 
-### App url
+### URL
 - App [http://localhost:8000](http://localhost:8000)
 - Dashboard [http://localhost:8000/login](http://localhost:8000/login)
 > Dashboard default username/password is **admin**/**admin**
