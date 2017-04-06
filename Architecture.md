@@ -1,1 +1,1 @@
-Architecture
+[[junkiri/architecture.png]]
